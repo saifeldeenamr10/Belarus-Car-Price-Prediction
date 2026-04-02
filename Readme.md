@@ -150,8 +150,8 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 | ------------------------- | ------------- |
 | R² Score                  | 0.8530        |
 | Mean Squared Error (MSE)  | 4,704,555.78  |
-| Mean Absolute Error (MAE) | $1,414.28 USD |
-| Root Mean Squared Error   | $2,168.99 USD |
+| Mean Absolute Error (MAE) | 1414.2804910704947  |
+| Root Mean Squared Error   | 2168.9987959002524 |
 
 ## 🎯 Impact & Applications
 
