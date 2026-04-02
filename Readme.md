@@ -1,6 +1,7 @@
 # 🚗 Belarus Car Price Prediction
 
 ![](https://i0.wp.com/bestsellingcarsblog.com/wp-content/uploads/2020/01/Geely-Atlas-Belarus-2019.jpg?fit=600%2C400&ssl=1)
+
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/downloads/)
 [![Scikit-learn](https://img.shields.io/badge/scikit--learn-0.24%2B-orange.svg)](https://scikit-learn.org/)
 [![Pandas](https://img.shields.io/badge/pandas-1.3%2B-green.svg)](https://pandas.pydata.org/)
