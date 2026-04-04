@@ -182,9 +182,7 @@ The analysis successfully identified key predictors of car prices in the Belarus
 
 📧 Email: saifeldeenamr10@gmail.com
 
-## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## 🤝 Contributing
 
