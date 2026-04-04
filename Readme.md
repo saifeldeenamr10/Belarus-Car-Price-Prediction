@@ -125,8 +125,8 @@ Decision Tree Regressor was implemented with the following performance:
 Belarus Car Price Prediction/
 ├── Belarus Car Price Prediction.ipynb    # Main analysis notebook
 ├── cars.csv                              # Dataset (56,244 records)
-├── README.md                             # Project documentation
-└── description.md                        # This file
+└── README.md                             # Project documentation
+                       
 ```
 
 ## 🚀 Getting Started
